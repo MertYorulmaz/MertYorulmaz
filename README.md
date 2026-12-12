@@ -8,7 +8,7 @@ I’m a software developer building independent products and developer tools. I 
 
 [View Stylized Sky & Weather on Fab](https://www.fab.com/listings/1f82c8d0-8fa2-4fca-92c0-b17fa55e361d)
 
-<!-- Add the Technical showcase link once the public repository responds. Add the Portfolio link after the approved HTTPS site is live. -->
+[Technical showcase](https://github.com/MertYorulmaz/devotia-weather-showcase)
 
 ## Technologies
 
